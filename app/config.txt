@@ -1,6 +1,14 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 color=red
 =======
 color=green
 background_color=red
 >>>>>>> a0d67cd (add color)
+=======
+color=green
+background_color=red
+=======
+color=red
+>>>>>>> 75be10f (change color)
+>>>>>>> 2f35879 (change color)
