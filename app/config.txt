@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 color=red
+=======
+color=orange
+if
+weather=sunny
+>>>>>>> 66e1b12 (fix bug in config)
