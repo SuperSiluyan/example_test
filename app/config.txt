@@ -1,27 +1,19 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
 color=red
-=======
 color=green
 background_color=red
->>>>>>> a0d67cd (add color)
-=======
-=======
->>>>>>> a20b92f (add color)
+a20b92f (add color)
 color=green
 background_color=red
-=======
 color=red
->>>>>>> 75be10f (change color)
-<<<<<<< HEAD
->>>>>>> 2f35879 (change color)
-=======
-=======
+75be10f (change color)
+HEAD
+2f35879 (change color)
 color=red
-=======
 color=green
 background_color=red
->>>>>>> a0d67cd (add color)
->>>>>>> e256925 (add color)
->>>>>>> a20b92f (add color)
+a0d67cd (add color)
+e256925 (add color)
+a20b92f (add color)
+color=green
+background_color=red
+feature_1
